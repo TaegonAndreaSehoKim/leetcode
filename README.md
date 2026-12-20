@@ -44,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1441-build-an-array-with-stack-operations](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1470-shuffle-the-array](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1470-shuffle-the-array/) | Easy |
 | [1929-concatenation-of-array](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
+| [2605-form-smallest-number-from-two-digit-arrays](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/2605-form-smallest-number-from-two-digit-arrays/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -74,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0929-unique-email-addresses](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/0929-unique-email-addresses/) | Easy |
 | [0981-time-based-key-value-store](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [2605-form-smallest-number-from-two-digit-arrays](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/2605-form-smallest-number-from-two-digit-arrays/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -320,4 +322,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2605-form-smallest-number-from-two-digit-arrays](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/2605-form-smallest-number-from-two-digit-arrays/) | Easy |
 <!---LeetCode Topics End-->
