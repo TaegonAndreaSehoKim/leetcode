@@ -43,6 +43,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1441-build-an-array-with-stack-operations](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1470-shuffle-the-array](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1470-shuffle-the-array/) | Easy |
+| [1730-shortest-path-to-get-food](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1730-shortest-path-to-get-food/) | Medium |
 | [1929-concatenation-of-array](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/2605-form-smallest-number-from-two-digit-arrays/) | Easy |
 ## Simulation
@@ -228,6 +229,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0054-spiral-matrix](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/0054-spiral-matrix/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0994-rotting-oranges](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/0994-rotting-oranges/) | Medium |
+| [1730-shortest-path-to-get-food](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1730-shortest-path-to-get-food/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -278,6 +280,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0226-invert-binary-tree](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0994-rotting-oranges](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/0994-rotting-oranges/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
+| [1730-shortest-path-to-get-food](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1730-shortest-path-to-get-food/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
