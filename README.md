@@ -42,6 +42,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0929-unique-email-addresses](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/0929-unique-email-addresses/) | Easy |
 | [0994-rotting-oranges](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/0994-rotting-oranges/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [1395-count-number-of-teams](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1395-count-number-of-teams/) | Medium |
 | [1441-build-an-array-with-stack-operations](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1470-shuffle-the-array](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1470-shuffle-the-array/) | Easy |
 | [1730-shortest-path-to-get-food](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1730-shortest-path-to-get-food/) | Medium |
@@ -154,6 +155,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0435-non-overlapping-intervals](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/0435-non-overlapping-intervals/) | Medium |
+| [1395-count-number-of-teams](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1395-count-number-of-teams/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -240,6 +242,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0729-my-calendar-i](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/0729-my-calendar-i/) | Medium |
 | [0731-my-calendar-ii](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/0731-my-calendar-ii/) | Medium |
+| [1395-count-number-of-teams](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1395-count-number-of-teams/) | Medium |
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -330,4 +333,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/2605-form-smallest-number-from-two-digit-arrays/) | Easy |
+## Binary Indexed Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1395-count-number-of-teams](https://github.com/TaegonAndreaSehoKim/leetcode/tree/main/1395-count-number-of-teams/) | Medium |
 <!---LeetCode Topics End-->
