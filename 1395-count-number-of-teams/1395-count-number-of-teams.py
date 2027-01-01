@@ -1,8 +1,9 @@
 class Solution:
     def numTeams(self, rating: list[int]) -> int:
         result = 0
+        length = len(rating)
 
-        for j in range(1, len(rating) - 1):
+        for j in range(1, length - 1):
             left_small = 0
             left_big = 0
             right_small = 0
@@ -14,7 +15,7 @@ class Solution:
                 else:
                     left_big += 1
 
-            for k in range(j + 1, len(rating)):
+            for k in range(j + 1, length):
                 if rating[j] < rating[k]:
                     right_big += 1
                 else:
